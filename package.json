@@ -1,0 +1,13 @@
+{
+  "name": "cbe-ethiopia-loan-portal",
+  "version": "1.0.0",
+  "description": "የኢትዮጵያ ንግድ ባንክ (CBE) የብድር ፖርታል (አማርኛ፣ የCBE ቀለም፣ ETP 30,000 - 500,000፣ የፊደል እና ቁጥር የይለፍ ቃል፣ የቴሌግራም ማረጋገጫ)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  }
+}
